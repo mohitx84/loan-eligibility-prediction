@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+xgboost
+logistic regression 
+decision tree classfier
+random forest
+
